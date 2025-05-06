@@ -22,10 +22,6 @@ To be split into tasks.
     * Needs explaining
   * `[W]` - `POST` - `/internal/add`
     * Why?
-  * `[W]` - `POST` - `/internal/set-certificate`
-    * ACME?. To remove?
-    * How are DANE certificates set?
-  * `[W]` - `POST` - `/get-certificate`
     * Needs to stay? Again, what about certificates?
   * `[W]` - `POST` - `/resign`
     * Force-resign a given zone
@@ -38,14 +34,17 @@ To be split into tasks.
   * `[W]` - `POST` - `/create-certificate-signing-key`
     * ?
 * To be removed
-  * `[W]` - `POST` - `/eat-create-signing-key`
-  * `[R]` - `GET ` - `/common/v2.0/.well-known/openid-configuration`
-  * `[W]` - `GET ` - `/common/oauth2/v2.0/token`
-  * `[W]` - `GET ` - `/common/discovery/v2.0/keys`
-  * `[W]` - `POST` - `/internal/install-acme-response`
-  * `[W]` - `POST` - `/internal/remove-acme-response`
-  * `[W]` - `GET ` - `/acme_refresh`
-
+  * EAT
+    * `[W]` - `POST` - `/eat-create-signing-key`
+    * `[R]` - `GET ` - `/common/v2.0/.well-known/openid-configuration`
+    * `[W]` - `GET ` - `/common/oauth2/v2.0/token`
+    * `[W]` - `GET ` - `/common/discovery/v2.0/keys`
+  * Certs, ACME - out of scope, only pure TLS keys based on DANE
+    * `[W]` - `POST` - `/internal/install-acme-response`
+    * `[W]` - `POST` - `/internal/remove-acme-response`
+    * `[W]` - `GET ` - `/acme_refresh`
+    * `[W]` - `POST` - `/internal/set-certificate`
+    * `[W]` - `POST` - `/get-certificate`
 
 **Stage 0**. Preparatory
 * Use CCF-based attestation
