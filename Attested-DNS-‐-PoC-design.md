@@ -30,8 +30,6 @@ To be split into tasks.
     * Purely for debug? Can stay?
   * `[W]` - `GET ` - `/endorsements`
     * What for?
-  * `[W]` - `POST` - `/create-certificate-signing-key`
-    * ?
 * To be removed
   * EAT
     * `[W]` - `POST` - `/eat-create-signing-key`
@@ -44,6 +42,7 @@ To be split into tasks.
     * `[W]` - `GET ` - `/acme_refresh`
     * `[W]` - `POST` - `/internal/set-certificate`
     * `[W]` - `POST` - `/get-certificate`
+    * `[W]` - `POST` - `/create-certificate-signing-key`
 
 **Stage 0**. Preparatory
 * Use CCF-based attestation
