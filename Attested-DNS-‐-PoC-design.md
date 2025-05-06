@@ -19,13 +19,24 @@ To be split into tasks.
   * `[R]` - `POST` - `/dns-query`
 * To be classified
   * `[W]` - `POST` - `/internal/set-parent-delegation-policy`
+    * Needs explaining
   * `[W]` - `POST` - `/internal/add`
+    * Why?
   * `[W]` - `POST` - `/internal/set-certificate`
+    * ACME?. To remove?
+    * How are DANE certificates set?
   * `[W]` - `POST` - `/get-certificate`
+    * Needs to stay? Again, what about certificates?
   * `[W]` - `POST` - `/resign`
+    * Force-resign a given zone
+    * No KSK/ZSK change?..
+    * Why not recursive call?..
   * `[W]` - `GET ` - `/dump`
+    * Purely for debug? Can stay?
   * `[W]` - `GET ` - `/endorsements`
+    * What for?
   * `[W]` - `POST` - `/create-certificate-signing-key`
+    * ?
 * To be removed
   * `[W]` - `POST` - `/eat-create-signing-key`
   * `[R]` - `GET ` - `/common/v2.0/.well-known/openid-configuration`
