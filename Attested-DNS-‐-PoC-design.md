@@ -22,7 +22,6 @@ To be split into tasks.
     * Needs explaining
   * `[W]` - `POST` - `/internal/add`
     * Why?
-    * Needs to stay? Again, what about certificates?
   * `[W]` - `POST` - `/resign`
     * Force-resign a given zone
     * No KSK/ZSK change?..
