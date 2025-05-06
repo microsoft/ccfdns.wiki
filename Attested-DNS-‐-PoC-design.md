@@ -2,6 +2,7 @@ To be split into tasks.
 
 **Current state**
 * Endpoints
+  * Service configuration
   * `[W]` - `POST` - `/configure`
   * `[R]` - `GET ` - `/configuration-receipt`
   * `[R]` - `GET ` - `/registration-receipt`
