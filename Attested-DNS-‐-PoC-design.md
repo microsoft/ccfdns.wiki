@@ -11,19 +11,20 @@ To be split into tasks.
 * Delegation
   * `[W]` - `POST` - `/register-delegation`
   * `[R]` - `GET ` - `/delegation-receipt`
-* `[W]` - `POST` - `/internal/set-parent-delegation-policy`
-
-* `[W]` - `POST` - `/internal/add`
-* `[R]` - `GET ` - `/dns-query`
-* `[R]` - `POST` - `/dns-query`
-* `[W]` - `POST` - `/internal/set-certificate`
-* `[W]` - `POST` - `/get-certificate`
-* `[W]` - `POST` - `/resign`
-* `[W]` - `GET ` - `/dump`
-* `[W]` - `GET ` - `/registration-policy`
-* `[W]` - `GET ` - `/delegation-policy`
-* `[W]` - `GET ` - `/endorsements`
-* `[W]` - `POST` - `/create-certificate-signing-key`
+* Resolver
+  * `[R]` - `GET ` - `/dns-query`
+  * `[R]` - `POST` - `/dns-query`
+* To be classified
+  * `[W]` - `POST` - `/internal/set-parent-delegation-policy`
+  * `[W]` - `POST` - `/internal/add`
+  * `[W]` - `POST` - `/internal/set-certificate`
+  * `[W]` - `POST` - `/get-certificate`
+  * `[W]` - `POST` - `/resign`
+  * `[W]` - `GET ` - `/dump`
+  * `[W]` - `GET ` - `/registration-policy`
+  * `[W]` - `GET ` - `/delegation-policy`
+  * `[W]` - `GET ` - `/endorsements`
+  * `[W]` - `POST` - `/create-certificate-signing-key`
 * To be removed
   * `[W]` - `POST` - `/eat-create-signing-key`
   * `[R]` - `GET ` - `/common/v2.0/.well-known/openid-configuration`
