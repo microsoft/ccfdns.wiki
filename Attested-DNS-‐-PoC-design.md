@@ -12,10 +12,8 @@ To be split into tasks.
   * `[W]` - `POST` - `/register-delegation`
   * `[R]` - `GET ` - `/delegation-receipt`
 * `[W]` - `POST` - `/internal/set-parent-delegation-policy`
-* `[W]` - `POST` - `/internal/install-acme-response`
-* `[W]` - `POST` - `/internal/remove-acme-response`
+
 * `[W]` - `POST` - `/internal/add`
-* `[W]` - `GET ` - `/acme_refresh`
 * `[R]` - `GET ` - `/dns-query`
 * `[R]` - `POST` - `/dns-query`
 * `[W]` - `POST` - `/internal/set-certificate`
@@ -31,6 +29,9 @@ To be split into tasks.
   * `[R]` - `GET ` - `/common/v2.0/.well-known/openid-configuration`
   * `[W]` - `GET ` - `/common/oauth2/v2.0/token`
   * `[W]` - `GET ` - `/common/discovery/v2.0/keys`
+  * `[W]` - `POST` - `/internal/install-acme-response`
+  * `[W]` - `POST` - `/internal/remove-acme-response`
+  * `[W]` - `GET ` - `/acme_refresh`
 
 
 **Stage 0**. Preparatory
