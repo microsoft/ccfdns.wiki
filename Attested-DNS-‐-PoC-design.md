@@ -25,15 +25,13 @@ To be split into tasks.
   * `[W]` - `GET ` - `/registration-policy`
   * `[W]` - `GET ` - `/delegation-policy`
   * `[W]` - `GET ` - `/endorsements`
-  * `[W]` - `POST` - `/eat-create-signing-key`
-    * For EAT. **To be deleted** as not planned for PoC.
   * `[W]` - `POST` - `/create-certificate-signing-key`
-  * `[W]` - `GET ` - `/common/discovery/v2.0/keys`
-    * For EAT. **To be deleted** as not planned for PoC.
-  * `[R]` - `GET ` - `/common/v2.0/.well-known/openid-configuration`
-    * For EAT. **To be deleted** as not planned for PoC.
-  * `[W]` - `GET ` - `/common/oauth2/v2.0/token`
-    * For EAT. **To be deleted** as not planned for PoC.
+  * To be removed
+    * `[W]` - `POST` - `/eat-create-signing-key`
+    * `[R]` - `GET ` - `/common/v2.0/.well-known/openid-configuration`
+    * `[W]` - `GET ` - `/common/oauth2/v2.0/token`
+    * `[W]` - `GET ` - `/common/discovery/v2.0/keys`
+
 
 **Stage 0**. Preparatory
 * Use CCF-based attestation
