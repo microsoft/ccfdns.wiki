@@ -1,36 +1,36 @@
 To be split into tasks.
 
-**Current state**
-* Endpoints
-  * ADNS configuration
-    * `[W]` - `POST` - `/configure`
-    * `[R]` - `GET ` - `/configuration-receipt`
-  * Service registration
-    * `[W]` - `POST` - `/register-service`
-    * `[R]` - `GET ` - `/registration-receipt`
-  * Delegation
-    * `[W]` - `POST` - `/register-delegation`
-    * `[R]` - `GET ` - `/delegation-receipt`
-  * `[W]` - `POST` - `/internal/set-parent-delegation-policy`
-  * `[W]` - `POST` - `/internal/install-acme-response`
-  * `[W]` - `POST` - `/internal/remove-acme-response`
-  * `[W]` - `POST` - `/internal/add`
-  * `[W]` - `GET ` - `/acme_refresh`
-  * `[R]` - `GET ` - `/dns-query`
-  * `[R]` - `POST` - `/dns-query`
-  * `[W]` - `POST` - `/internal/set-certificate`
-  * `[W]` - `POST` - `/get-certificate`
-  * `[W]` - `POST` - `/resign`
-  * `[W]` - `GET ` - `/dump`
-  * `[W]` - `GET ` - `/registration-policy`
-  * `[W]` - `GET ` - `/delegation-policy`
-  * `[W]` - `GET ` - `/endorsements`
-  * `[W]` - `POST` - `/create-certificate-signing-key`
-  * To be removed
-    * `[W]` - `POST` - `/eat-create-signing-key`
-    * `[R]` - `GET ` - `/common/v2.0/.well-known/openid-configuration`
-    * `[W]` - `GET ` - `/common/oauth2/v2.0/token`
-    * `[W]` - `GET ` - `/common/discovery/v2.0/keys`
+# Current state
+## Endpoints
+* ADNS configuration
+  * `[W]` - `POST` - `/configure`
+  * `[R]` - `GET ` - `/configuration-receipt`
+* Service registration
+  * `[W]` - `POST` - `/register-service`
+  * `[R]` - `GET ` - `/registration-receipt`
+* Delegation
+  * `[W]` - `POST` - `/register-delegation`
+  * `[R]` - `GET ` - `/delegation-receipt`
+* `[W]` - `POST` - `/internal/set-parent-delegation-policy`
+* `[W]` - `POST` - `/internal/install-acme-response`
+* `[W]` - `POST` - `/internal/remove-acme-response`
+* `[W]` - `POST` - `/internal/add`
+* `[W]` - `GET ` - `/acme_refresh`
+* `[R]` - `GET ` - `/dns-query`
+* `[R]` - `POST` - `/dns-query`
+* `[W]` - `POST` - `/internal/set-certificate`
+* `[W]` - `POST` - `/get-certificate`
+* `[W]` - `POST` - `/resign`
+* `[W]` - `GET ` - `/dump`
+* `[W]` - `GET ` - `/registration-policy`
+* `[W]` - `GET ` - `/delegation-policy`
+* `[W]` - `GET ` - `/endorsements`
+* `[W]` - `POST` - `/create-certificate-signing-key`
+* To be removed
+  * `[W]` - `POST` - `/eat-create-signing-key`
+  * `[R]` - `GET ` - `/common/v2.0/.well-known/openid-configuration`
+  * `[W]` - `GET ` - `/common/oauth2/v2.0/token`
+  * `[W]` - `GET ` - `/common/discovery/v2.0/keys`
 
 
 **Stage 0**. Preparatory
