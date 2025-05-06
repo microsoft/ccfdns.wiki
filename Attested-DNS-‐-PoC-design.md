@@ -2,11 +2,15 @@ To be split into tasks.
 
 **Current state**
 * Endpoints
-  * Service configuration
-  * `[W]` - `POST` - `/configure`
-  * `[R]` - `GET ` - `/configuration-receipt`
-  * `[R]` - `GET ` - `/registration-receipt`
-  * `[R]` - `GET ` - `/delegation-receipt`
+  * ADNS configuration
+    * `[W]` - `POST` - `/configure`
+    * `[R]` - `GET ` - `/configuration-receipt`
+  * Service registration
+    * `[W]` - `POST` - `/register-service`
+    * `[R]` - `GET ` - `/registration-receipt`
+  * Delegation
+    * `[W]` - `POST` - `/register-delegation`
+    * `[R]` - `GET ` - `/delegation-receipt`
   * `[W]` - `POST` - `/internal/set-parent-delegation-policy`
   * `[W]` - `POST` - `/internal/install-acme-response`
   * `[W]` - `POST` - `/internal/remove-acme-response`
@@ -14,8 +18,6 @@ To be split into tasks.
   * `[W]` - `GET ` - `/acme_refresh`
   * `[R]` - `GET ` - `/dns-query`
   * `[R]` - `POST` - `/dns-query`
-  * `[W]` - `POST` - `/register-service`
-  * `[W]` - `POST` - `/register-delegation`
   * `[W]` - `POST` - `/internal/set-certificate`
   * `[W]` - `POST` - `/get-certificate`
   * `[W]` - `POST` - `/resign`
