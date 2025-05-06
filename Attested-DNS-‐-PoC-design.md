@@ -5,6 +5,9 @@ To be split into tasks.
 * ADNS configuration
   * `[W]` - `POST` - `/configure`
   * `[R]` - `GET ` - `/configuration-receipt`
+* Policies
+  * `[W]` - `GET ` - `/registration-policy`
+  * `[W]` - `GET ` - `/delegation-policy`
 * Service registration
   * `[W]` - `POST` - `/register-service`
   * `[R]` - `GET ` - `/registration-receipt`
@@ -21,8 +24,6 @@ To be split into tasks.
   * `[W]` - `POST` - `/get-certificate`
   * `[W]` - `POST` - `/resign`
   * `[W]` - `GET ` - `/dump`
-  * `[W]` - `GET ` - `/registration-policy`
-  * `[W]` - `GET ` - `/delegation-policy`
   * `[W]` - `GET ` - `/endorsements`
   * `[W]` - `POST` - `/create-certificate-signing-key`
 * To be removed
