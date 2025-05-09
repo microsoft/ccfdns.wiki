@@ -47,6 +47,7 @@ To be split into tasks.
 **Stage 0**. Preparatory
 * Use CCF-based attestation
 * Get rid of unnecessary code
+* Unit and e2e tests in CI
 
 **Stage 1**. First e2e test
 * Setup an aDNS instance
