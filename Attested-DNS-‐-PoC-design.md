@@ -36,7 +36,7 @@ To be split into tasks.
     * `[R]` - `GET ` - `/common/v2.0/.well-known/openid-configuration`
     * `[W]` - `GET ` - `/common/oauth2/v2.0/token`
     * `[W]` - `GET ` - `/common/discovery/v2.0/keys`
-  * Certs, ACME - out of scope, only pure TLS keys based on DANE
+  * Certs, ACME - out of scope, only pure TLS keys based on DANE (removed in [#16](https://github.com/microsoft/ccfdns/pull/16))
     * `[W]` - `POST` - `/internal/install-acme-response`
     * `[W]` - `POST` - `/internal/remove-acme-response`
     * `[W]` - `GET ` - `/acme_refresh`
