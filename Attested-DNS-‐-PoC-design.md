@@ -32,7 +32,7 @@ To be split into tasks.
     * What for?
 * To be removed
   * EAT
-    * `[W]` - `POST` - `/eat-create-signing-key` (removed in [#16](https://github.com/microsoft/ccfdns/pull/20))
+    * `[W]` - `POST` - `/eat-create-signing-key` (removed in [#20](https://github.com/microsoft/ccfdns/pull/20))
     * `[R]` - `GET ` - `/common/v2.0/.well-known/openid-configuration`
     * `[W]` - `GET ` - `/common/oauth2/v2.0/token`
     * `[W]` - `GET ` - `/common/discovery/v2.0/keys`
