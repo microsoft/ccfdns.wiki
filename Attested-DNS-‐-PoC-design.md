@@ -30,19 +30,19 @@ To be split into tasks.
     * Purely for debug? Can stay?
   * `[W]` - `GET ` - `/endorsements`
     * What for?
-* To be removed
-  * EAT
-    * `[W]` - `POST` - `/eat-create-signing-key` (removed in [#20](https://github.com/microsoft/ccfdns/pull/20))
-    * `[R]` - `GET ` - `/common/v2.0/.well-known/openid-configuration`
-    * `[W]` - `GET ` - `/common/oauth2/v2.0/token`
-    * `[W]` - `GET ` - `/common/discovery/v2.0/keys`
-  * Certs, ACME - out of scope, only pure TLS keys based on DANE (removed in [#16](https://github.com/microsoft/ccfdns/pull/16))
-    * `[W]` - `POST` - `/internal/install-acme-response`
-    * `[W]` - `POST` - `/internal/remove-acme-response`
-    * `[W]` - `GET ` - `/acme_refresh`
-    * `[W]` - `POST` - `/internal/set-certificate`
-    * `[W]` - `POST` - `/get-certificate`
-    * `[W]` - `POST` - `/create-certificate-signing-key`
+_* To be removed_
+  _* EAT_
+    _* `[W]` - `POST` - `/eat-create-signing-key` (removed in [#20](https://github.com/microsoft/ccfdns/pull/20))_
+    _* `[R]` - `GET ` - `/common/v2.0/.well-known/openid-configuration`_
+    _* `[W]` - `GET ` - `/common/oauth2/v2.0/token`_
+    _* `[W]` - `GET ` - `/common/discovery/v2.0/keys`_
+  _* Certs, ACME - out of scope, only pure TLS keys based on DANE (removed in [#16](https://github.com/microsoft/ccfdns/pull/16))_
+    _* `[W]` - `POST` - `/internal/install-acme-response`_
+    _* `[W]` - `POST` - `/internal/remove-acme-response`_
+    _* `[W]` - `GET ` - `/acme_refresh`_
+    _* `[W]` - `POST` - `/internal/set-certificate`_
+    _* `[W]` - `POST` - `/get-certificate`_
+    _* `[W]` - `POST` - `/create-certificate-signing-key`_
 
 **Stage 0**. Preparatory
 * Use CCF-based attestation
