@@ -30,7 +30,7 @@ To be split into tasks.
     * Purely for debug? Can stay?
   * `[W]` - `GET ` - `/endorsements`
     * What for?
-* To be removed
+* **Removed**
   * EAT
     * `[W]` - `POST` - `/eat-create-signing-key` (removed in [#20](https://github.com/microsoft/ccfdns/pull/20))
     * `[R]` - `GET ` - `/common/v2.0/.well-known/openid-configuration`
