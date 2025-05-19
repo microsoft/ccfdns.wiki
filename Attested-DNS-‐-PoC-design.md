@@ -49,13 +49,10 @@ To be split into tasks.
 * Get rid of unnecessary code
 * Unit and e2e tests in CI
 
-**Stage 1**. First e2e test
+**Stage 1**. Full demo-like e2e test
 * Setup an aDNS instance
 * `/configure` with some RP policies
 * Start service `A`
 * Register `A` in the aDNS instance
 * Resolve `A`, get TLS key `K`
 * Connect to `A` with `K`
-
-TBD
-* Delegation (at least two instances, one TLD, one domain)
