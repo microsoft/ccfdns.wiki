@@ -55,3 +55,7 @@ To be split into tasks.
 * Register `A` in the aDNS instance
 * Resolve `A`, get TLS key `K`
 * Connect to `A` with `K`
+
+# Planned impl. documentation
+## Registering a service
+TBD
