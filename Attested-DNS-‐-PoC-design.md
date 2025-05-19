@@ -7,13 +7,9 @@ To be split into tasks.
   * `[R]` - `GET ` - `/configuration-receipt`
 * Policies
   * `[W]` - `GET ` - `/registration-policy`
-  * `[W]` - `GET ` - `/delegation-policy`
 * Service registration
   * `[W]` - `POST` - `/register-service`
   * `[R]` - `GET ` - `/registration-receipt`
-* Delegation
-  * `[W]` - `POST` - `/register-delegation`
-  * `[R]` - `GET ` - `/delegation-receipt`
 * Resolver
   * `[R]` - `GET ` - `/dns-query`
   * `[R]` - `POST` - `/dns-query`
@@ -31,6 +27,10 @@ To be split into tasks.
   * `[W]` - `GET ` - `/endorsements`
     * What for?
 * **Removed**
+  * Delegation
+    * `[W]` - `POST` - `/register-delegation`
+    * `[R]` - `GET ` - `/delegation-receipt`
+    * `[W]` - `GET ` - `/delegation-policy`
   * EAT
     * `[W]` - `POST` - `/eat-create-signing-key` (removed in [#20](https://github.com/microsoft/ccfdns/pull/20))
     * `[R]` - `GET ` - `/common/v2.0/.well-known/openid-configuration`
