@@ -14,8 +14,6 @@ To be split into tasks.
   * `[R]` - `GET ` - `/dns-query`
   * `[R]` - `POST` - `/dns-query`
 * To be classified
-  * `[W]` - `POST` - `/internal/set-parent-delegation-policy`
-    * Needs explaining
   * `[W]` - `POST` - `/internal/add`
     * Why?
   * `[W]` - `POST` - `/resign`
@@ -31,6 +29,7 @@ To be split into tasks.
     * `[W]` - `POST` - `/register-delegation`
     * `[R]` - `GET ` - `/delegation-receipt`
     * `[W]` - `GET ` - `/delegation-policy`
+    * `[W]` - `POST` - `/internal/set-parent-delegation-policy`
   * EAT
     * `[W]` - `POST` - `/eat-create-signing-key` (removed in [#20](https://github.com/microsoft/ccfdns/pull/20))
     * `[R]` - `GET ` - `/common/v2.0/.well-known/openid-configuration`
