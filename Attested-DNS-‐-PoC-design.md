@@ -4,6 +4,7 @@
 * `[R]` - `GET ` - `/configuration-receipt`
 * `[W]` - `GET ` - `/registration-policy`
 * `[W]` - `POST` - `/register-service`
+  * tbd
 * `[R]` - `GET ` - `/registration-receipt`
 * `[R]` - `GET ` - `/dns-query`
 * `[R]` - `POST` - `/dns-query`
